@@ -1,0 +1,379 @@
+{
+  "python": [
+    {
+      "q": "Which type is immutable?",
+      "options": [
+        "list",
+        "tuple",
+        "dict"
+      ],
+      "answer": "tuple"
+    },
+    {
+      "q": "What does len([1,2,3]) return?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "3"
+    },
+    {
+      "q": "Which keyword defines a function?",
+      "options": [
+        "func",
+        "def",
+        "lambda only"
+      ],
+      "answer": "def"
+    }
+  ],
+  "oop": [
+    {
+      "q": "Which method initialises a new object?",
+      "options": [
+        "__init__",
+        "__str__",
+        "__len__"
+      ],
+      "answer": "__init__"
+    },
+    {
+      "q": "Reusing a parent class is called",
+      "options": [
+        "inheritance",
+        "iteration",
+        "indexing"
+      ],
+      "answer": "inheritance"
+    },
+    {
+      "q": "Hiding internal details is",
+      "options": [
+        "encapsulation",
+        "recursion",
+        "compilation"
+      ],
+      "answer": "encapsulation"
+    }
+  ],
+  "dsa": [
+    {
+      "q": "Which structure is first-in, first-out?",
+      "options": [
+        "stack",
+        "queue",
+        "tree"
+      ],
+      "answer": "queue"
+    },
+    {
+      "q": "Binary search time complexity?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "answer": "O(log n)"
+    },
+    {
+      "q": "Average dictionary lookup?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": "O(1)"
+    }
+  ],
+  "sql": [
+    {
+      "q": "Which clause filters rows?",
+      "options": [
+        "WHERE",
+        "ORDER BY",
+        "SELECT"
+      ],
+      "answer": "WHERE"
+    },
+    {
+      "q": "Which join keeps all left table rows?",
+      "options": [
+        "INNER",
+        "LEFT",
+        "CROSS"
+      ],
+      "answer": "LEFT"
+    },
+    {
+      "q": "Which function counts rows?",
+      "options": [
+        "SUM",
+        "COUNT",
+        "MAX"
+      ],
+      "answer": "COUNT"
+    }
+  ],
+  "git": [
+    {
+      "q": "Which command saves staged changes?",
+      "options": [
+        "git push",
+        "git commit",
+        "git add"
+      ],
+      "answer": "git commit"
+    },
+    {
+      "q": "Which command copies a remote repo?",
+      "options": [
+        "git clone",
+        "git init",
+        "git branch"
+      ],
+      "answer": "git clone"
+    },
+    {
+      "q": "Which command uploads commits?",
+      "options": [
+        "git pull",
+        "git push",
+        "git log"
+      ],
+      "answer": "git push"
+    }
+  ],
+  "rest api": [
+    {
+      "q": "Which method usually creates a resource?",
+      "options": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "answer": "POST"
+    },
+    {
+      "q": "Status code for Not Found?",
+      "options": [
+        "200",
+        "404",
+        "500"
+      ],
+      "answer": "404"
+    },
+    {
+      "q": "Common REST data format?",
+      "options": [
+        "JSON",
+        "PNG",
+        "EXE"
+      ],
+      "answer": "JSON"
+    }
+  ],
+  "excel": [
+    {
+      "q": "Which function looks up a value in a table?",
+      "options": [
+        "VLOOKUP",
+        "CONCAT",
+        "NOW"
+      ],
+      "answer": "VLOOKUP"
+    },
+    {
+      "q": "Which tool summarises large data?",
+      "options": [
+        "Pivot table",
+        "Spell check",
+        "Freeze panes"
+      ],
+      "answer": "Pivot table"
+    },
+    {
+      "q": "A formula begins with",
+      "options": [
+        "=",
+        "#",
+        "@"
+      ],
+      "answer": "="
+    }
+  ],
+  "statistics": [
+    {
+      "q": "Median of 2, 9, 4?",
+      "options": [
+        "2",
+        "4",
+        "9"
+      ],
+      "answer": "4"
+    },
+    {
+      "q": "Spread of data is measured by",
+      "options": [
+        "mean",
+        "standard deviation",
+        "mode"
+      ],
+      "answer": "standard deviation"
+    },
+    {
+      "q": "Probability of heads for a fair coin?",
+      "options": [
+        "0.25",
+        "0.5",
+        "1"
+      ],
+      "answer": "0.5"
+    }
+  ],
+  "communication": [
+    {
+      "q": "A good interview answer is",
+      "options": [
+        "structured with an example",
+        "as long as possible",
+        "memorised word for word"
+      ],
+      "answer": "structured with an example"
+    },
+    {
+      "q": "STAR stands for",
+      "options": [
+        "Situation Task Action Result",
+        "Start Talk Answer Repeat",
+        "Skill Test Aim Rank"
+      ],
+      "answer": "Situation Task Action Result"
+    },
+    {
+      "q": "If you don't know an answer",
+      "options": [
+        "be honest and explain your approach",
+        "guess confidently",
+        "stay silent"
+      ],
+      "answer": "be honest and explain your approach"
+    }
+  ],
+  "html": [
+    {
+      "q": "Tag for a hyperlink?",
+      "options": [
+        "<a>",
+        "<p>",
+        "<div>"
+      ],
+      "answer": "<a>"
+    },
+    {
+      "q": "Largest heading?",
+      "options": [
+        "<h1>",
+        "<h6>",
+        "<head>"
+      ],
+      "answer": "<h1>"
+    },
+    {
+      "q": "Attribute for image text?",
+      "options": [
+        "alt",
+        "src",
+        "href"
+      ],
+      "answer": "alt"
+    }
+  ],
+  "css": [
+    {
+      "q": "Selector for a class?",
+      "options": [
+        ".name",
+        "#name",
+        "name()"
+      ],
+      "answer": ".name"
+    },
+    {
+      "q": "Property for text colour?",
+      "options": [
+        "color",
+        "font",
+        "background"
+      ],
+      "answer": "color"
+    },
+    {
+      "q": "One-dimensional layout system?",
+      "options": [
+        "Flexbox",
+        "Float",
+        "Z-index"
+      ],
+      "answer": "Flexbox"
+    }
+  ],
+  "javascript": [
+    {
+      "q": "Keyword for a constant?",
+      "options": [
+        "var",
+        "const",
+        "static"
+      ],
+      "answer": "const"
+    },
+    {
+      "q": "Strict equality operator?",
+      "options": [
+        "=",
+        "==",
+        "==="
+      ],
+      "answer": "==="
+    },
+    {
+      "q": "Object for async results?",
+      "options": [
+        "Promise",
+        "Array",
+        "Math"
+      ],
+      "answer": "Promise"
+    }
+  ],
+  "machine learning": [
+    {
+      "q": "Predicting a price is",
+      "options": [
+        "regression",
+        "clustering",
+        "encryption"
+      ],
+      "answer": "regression"
+    },
+    {
+      "q": "Memorising training data is",
+      "options": [
+        "overfitting",
+        "normalising",
+        "sampling"
+      ],
+      "answer": "overfitting"
+    },
+    {
+      "q": "Data used for final evaluation?",
+      "options": [
+        "test set",
+        "training set",
+        "labels only"
+      ],
+      "answer": "test set"
+    }
+  ]
+}

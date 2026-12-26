@@ -1,0 +1,43 @@
+{
+  "Python Developer": {
+    "description": "Python developer building REST APIs with FastAPI, SQL databases, Git, OOP and data structures",
+    "skills": [
+      "python",
+      "oop",
+      "dsa",
+      "sql",
+      "git",
+      "rest api"
+    ]
+  },
+  "Data Analyst": {
+    "description": "Data analyst using SQL, Excel, Python and statistics to create reports and insights",
+    "skills": [
+      "sql",
+      "excel",
+      "python",
+      "statistics",
+      "communication"
+    ]
+  },
+  "Web Developer": {
+    "description": "Web developer building websites with HTML, CSS, JavaScript, REST APIs and Git",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "rest api",
+      "git"
+    ]
+  },
+  "ML Engineer": {
+    "description": "Machine learning engineer using Python, statistics, machine learning models and SQL",
+    "skills": [
+      "python",
+      "machine learning",
+      "statistics",
+      "sql",
+      "git"
+    ]
+  }
+}

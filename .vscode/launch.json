@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Backend (FastAPI)", "type": "debugpy", "request": "launch", "module": "uvicorn",
+     "args": ["backend.main:app", "--reload", "--port", "8000"], "cwd": "${workspaceFolder}"},
+    {"name": "Frontend (Streamlit)", "type": "debugpy", "request": "launch", "module": "streamlit",
+     "args": ["run", "frontend/app.py"], "cwd": "${workspaceFolder}"}
+  ],
+  "compounds": [{"name": "Run Full Project", "configurations": ["Backend (FastAPI)", "Frontend (Streamlit)"]}]
+}

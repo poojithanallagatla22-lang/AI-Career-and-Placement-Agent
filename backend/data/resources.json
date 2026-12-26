@@ -1,0 +1,15 @@
+{
+  "python": "https://docs.python.org/3/tutorial/",
+  "oop": "https://docs.python.org/3/tutorial/classes.html",
+  "dsa": "https://www.geeksforgeeks.org/data-structures/",
+  "sql": "https://www.w3schools.com/sql/",
+  "git": "https://git-scm.com/book/en/v2",
+  "rest api": "https://fastapi.tiangolo.com/tutorial/",
+  "excel": "https://support.microsoft.com/excel",
+  "statistics": "https://www.khanacademy.org/math/statistics-probability",
+  "communication": "https://www.indiabix.com/verbal-ability/questions-and-answers/",
+  "html": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+  "css": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+  "javascript": "https://javascript.info/",
+  "machine learning": "https://scikit-learn.org/stable/tutorial/"
+}

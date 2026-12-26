@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Junior Python Developer",
+    "company": "Demo Tech",
+    "description": "Python, FastAPI, REST API, SQL and Git"
+  },
+  {
+    "id": 2,
+    "title": "Backend Intern",
+    "company": "Sample Labs",
+    "description": "Python, OOP, data structures, SQL databases"
+  },
+  {
+    "id": 3,
+    "title": "Data Analyst Trainee",
+    "company": "Example Analytics",
+    "description": "SQL, Excel, statistics, reporting and communication"
+  },
+  {
+    "id": 4,
+    "title": "Frontend Intern",
+    "company": "Demo Web Studio",
+    "description": "HTML, CSS, JavaScript and Git"
+  },
+  {
+    "id": 5,
+    "title": "ML Intern",
+    "company": "Sample AI",
+    "description": "Python, machine learning, scikit-learn and statistics"
+  }
+]

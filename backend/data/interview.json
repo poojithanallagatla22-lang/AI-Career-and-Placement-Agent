@@ -1,0 +1,119 @@
+{
+  "python": {
+    "q": "What is the difference between a list and a tuple?",
+    "keywords": [
+      "mutable",
+      "immutable",
+      "list",
+      "tuple"
+    ]
+  },
+  "oop": {
+    "q": "Explain inheritance with an example.",
+    "keywords": [
+      "class",
+      "parent",
+      "child",
+      "reuse"
+    ]
+  },
+  "dsa": {
+    "q": "When would you use a stack instead of a queue?",
+    "keywords": [
+      "last",
+      "first",
+      "stack",
+      "queue"
+    ]
+  },
+  "sql": {
+    "q": "Explain INNER JOIN and LEFT JOIN.",
+    "keywords": [
+      "match",
+      "left",
+      "rows",
+      "null"
+    ]
+  },
+  "git": {
+    "q": "How do you resolve a merge conflict?",
+    "keywords": [
+      "conflict",
+      "edit",
+      "add",
+      "commit"
+    ]
+  },
+  "rest api": {
+    "q": "What makes an API RESTful?",
+    "keywords": [
+      "http",
+      "resource",
+      "stateless",
+      "get"
+    ]
+  },
+  "excel": {
+    "q": "How do you summarise a large dataset in Excel?",
+    "keywords": [
+      "pivot",
+      "filter",
+      "formula",
+      "chart"
+    ]
+  },
+  "statistics": {
+    "q": "When is the median better than the mean?",
+    "keywords": [
+      "outlier",
+      "skew",
+      "middle",
+      "average"
+    ]
+  },
+  "communication": {
+    "q": "Tell me about a challenge you faced in a project.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ]
+  },
+  "html": {
+    "q": "What is semantic HTML?",
+    "keywords": [
+      "meaning",
+      "header",
+      "accessibility",
+      "tag"
+    ]
+  },
+  "css": {
+    "q": "Explain the CSS box model.",
+    "keywords": [
+      "content",
+      "padding",
+      "border",
+      "margin"
+    ]
+  },
+  "javascript": {
+    "q": "What is a Promise?",
+    "keywords": [
+      "async",
+      "resolve",
+      "reject",
+      "then"
+    ]
+  },
+  "machine learning": {
+    "q": "What is overfitting and how do you reduce it?",
+    "keywords": [
+      "training",
+      "test",
+      "regular",
+      "data"
+    ]
+  }
+}
