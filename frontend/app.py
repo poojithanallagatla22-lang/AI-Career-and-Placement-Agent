@@ -7,7 +7,7 @@ from datetime import datetime
 import requests
 import streamlit as st
 
-API = "http://127.0.0.1:8000"  # "localhost" adds about 2 s per request on Windows
+API = "https://ai-career-and-placement-agent.onrender.com"
 
 
 @st.cache_resource
