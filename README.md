@@ -1,107 +1,164 @@
-🎓 AI Career & Placement Agent
+# 🚀 AI Career and Placement Agent
 
-An agent-style web app that helps students prepare for placements. It finds skill gaps, builds a roadmap, runs quizzes and mock interviews, and updates the plan based on results.
+## 📌 Project Overview
 
-📖 About the project
+The **AI Career and Placement Agent** is an intelligent application designed to help students prepare for their careers and placement opportunities. It uses Artificial Intelligence to analyze student skills, identify skill gaps, provide career guidance, recommend suitable job roles, and create personalized learning roadmaps.
 
-Many students prepare for placements without knowing which skills their target job needs, where they are weak, or what to study next. Advice, practice tests and job search are usually spread across different places.
+The main goal of this project is to make students placement-ready by providing personalized career support in one platform.
 
-AI Career & Placement Agent brings these into one app. A student sets a target role and shares their skills or resume. The system then finds the gaps, plans the study work, checks progress through quizzes and interviews, and changes the plan based on the results.
+## 🎯 Objectives
 
-The idea follows a simple loop: Plan → Execute → Learn → Improve.
+- Help students identify their strengths and weaknesses.
+- Analyze resumes and extract important skills.
+- Identify missing skills required for selected job roles.
+- Provide personalized career guidance.
+- Recommend suitable job opportunities.
+- Help students prepare for interviews.
+- Create personalized learning roadmaps.
 
-🧩 The agents
-Agent	What it does
-Profile	Reads the resume and typed skills
-Role match	Calculates role fit and ranks sample jobs
-Skill gap	Finds missing skills and weak quiz results
-Planning	Builds dated tasks and replans after quizzes
-Coach	Gives advice and interview feedback
+## ✨ Key Features
 
-Each agent is a step in a LangGraph workflow. They use clear rules and text matching, with an optional AI model for advice and feedback.
+1. **Student Registration and Login:** Allows students to create accounts and access their profiles.
+2. **Resume Analyzer:** Analyzes uploaded PDF and DOCX resumes and identifies skills and important sections.
+3. **Career Guidance:** Provides career suggestions based on student profiles and interests.
+4. **Skill Gap Analysis:** Identifies missing skills based on the student's selected career role.
+5. **Personalized Learning Roadmap:** Creates learning tasks to improve technical and professional skills.
+6. **Mock Interview:** Helps students practice interview questions and receive feedback.
+7. **Quiz Module:** Tests students' knowledge and evaluates their performance.
+8. **Job Recommendations:** Suggests suitable sample job opportunities based on student skills.
+9. **Progress Tracking:** Tracks learning activities, quiz scores, and interview practice.
+10. **Approval-Based Actions:** Prepares job application email drafts and calendar files for student review and approval.
 
-🔄 Example journey
-A student registers and chooses Python Developer with Python, Git, SQL and OOP.
-The app shows a 67% skill fit, with DSA and REST API missing.
-It creates a roadmap: learn the basics, build an exercise, then take a quiz.
-A quiz score below 70% adds revision and retake tasks.
-The student drafts a job application email or study calendar and approves it before using it.
-🛡️ Responsible design
-The student approves drafts; nothing is sent or scheduled automatically.
-Actions such as quizzes and approvals are recorded in an activity history.
-Each user can access only their own profile.
-✨ Features
-Register and login with salted, hashed passwords
-Student profile with target career, skills and resume upload
-Home dashboard with role fit, next tasks and skill progress
-AI Career Guidance: compares your skills with four career paths
-Resume Analyzer: rule-based score out of 100 with fixes
-Skill Gap Analysis and Learning Roadmap
-Quizzes and mock interviews that feed back into the plan
-Job recommendations using TF-IDF text matching (sample listings)
-Approvals: you approve email drafts and study calendars before using them
-Progress tracking and activity history
+## 🛠️ Technologies Used
 
-Supported roles: Python Developer, Data Analyst, Web Developer, ML Engineer.
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Streamlit | Frontend development |
+| FastAPI | Backend development |
+| LangGraph | AI agent workflow |
+| SQLite | Database management |
+| Scikit-learn | Skill and job matching |
+| HTML/CSS | User interface styling |
 
-🛠️ Tech stack
-Part	Technology
-Frontend	Streamlit
-Backend	FastAPI
-Agent workflow	LangGraph
-Matching	scikit-learn
-Database	SQLite
-🧠 How it works
-quiz results
-Profile
-Role match
-Skill gap
-Planning
-Coach
-🚀 Getting started
+## ⚙️ System Workflow
 
-You need Python 3.10 or newer.
+1. Student registers and logs into the application.
+2. Student enters personal, educational, and skill details.
+3. Student uploads their resume.
+4. The Resume Analyzer extracts relevant information.
+5. The Role Matching Agent identifies suitable career roles.
+6. The Skill Gap Agent identifies missing skills.
+7. The Planning Agent creates a personalized learning roadmap.
+8. The Career Coach provides guidance and interview preparation.
+9. Students track their progress and improve their skills.
 
-bash
-git clone https://github.com/YOUR-USERNAME/ai-career-agent.git
-cd ai-career-agent
+## 📂 Project Structure
+
+```text
+AI-Career-and-Placement-Agent/
+│
+├── .streamlit/
+├── .vscode/
+├── backend/
+│   ├── agents/
+│   ├── data/
+│   ├── auth.py
+│   ├── database.py
+│   ├── llm.py
+│   ├── main.py
+│   ├── tools.py
+│   └── workflow.py
+│
+├── frontend/
+│   └── app.py
+│
+├── .env.example
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## ▶️ Installation and Execution
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/poojithanallagatla22-lang/AI-Career-and-Placement-Agent.git
+```
+
+### Step 2: Open the Project
+
+```bash
+cd AI-Career-and-Placement-Agent
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
 python -m venv venv
-venv\Scripts\activate          # Windows
-# source venv/bin/activate     # Mac/Linux
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### Step 4: Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-Start the backend:
+### Step 5: Start the Backend
 
-bash
-uvicorn backend.main:app --port 8000
+```bash
+uvicorn backend.main:app --reload --port 8000
+```
 
-In a second terminal (activate venv again), start the frontend:
+### Step 6: Start the Frontend
 
-bash
+Open another terminal and run:
+
+```bash
 streamlit run frontend/app.py
+```
 
-Open http://localhost:8501. API documentation is at http://localhost:8000/docs.
+The application will open in your browser.
 
-🤖 Optional AI feedback
+## 🌟 Advantages
 
-The app works without an API key, using fixed rules. For AI-written coach advice and interview feedback, copy .env.example to .env and add a key for an OpenAI-compatible API. Your skill gaps and interview answers are then sent to that provider.
+- Provides personalized career guidance.
+- Helps students understand their skill gaps.
+- Improves resume quality and interview preparation.
+- Saves time in career planning.
+- Supports continuous learning and skill development.
+- Brings multiple placement preparation tools into one platform.
 
-📁 Project structure
-backend/
-  agents/        profile, role match, skill gap, planning, coach
-  data/          roles, quizzes, interview questions, sample jobs
-  main.py        API routes
-  auth.py        register and login
-  workflow.py    LangGraph flow
-  database.py    SQLite storage
-  tools.py       email draft and calendar file
-frontend/
-  app.py         all screens
-requirements.txt
-⚠️ Limitations
+## 🔮 Future Scope
 
-This is a prototype for local use. There is no password reset, refreshing the browser logs you out, and job listings are sample data. Scores are estimates, not a hiring assessment.
+- Integration with real-time job portals.
+- Advanced AI-powered resume recommendations.
+- Integration with college placement systems.
+- More programming languages and technical assessments.
+- Advanced interview simulations.
+- Cloud-based deployment.
+- Improved authentication and security.
 
-🔮 Future scope
+## ⚠️ Limitations
 
-Live job APIs, React frontend, MongoDB, and automatic reminders.
+- Job recommendations currently use sample job data.
+- Resume analysis depends on readable PDF or DOCX text.
+- Some AI feedback requires an API key.
+- The application is currently a prototype for demonstration purposes.
+
+## 🎓 Conclusion
+
+The **AI Career and Placement Agent** helps students prepare for their future careers through AI-based career guidance, resume analysis, skill gap identification, personalized learning plans, and interview preparation.
+
+It provides a single platform where students can understand their abilities, improve their skills, and become more confident about placement opportunities.
+
+**Project Name:** AI Career and Placement Agent
+
+**Domain:** Artificial Intelligence and Career Guidance
